@@ -19,11 +19,6 @@ hash = "eabd424d1eb8c62a5c9bc11a4ef090477e6323c9f30ef16dece120b5b44ca2f4"
 preserve = true
 
 [[files]]
-file = "mods/architectury-api.pw.toml"
-hash = "44391be60d4d86aca6997969089e5694e53f10e99d6c27c5001f24f85d688c87"
-metafile = true
-
-[[files]]
 file = "mods/ati-structures-vanilla-edition.pw.toml"
 hash = "770bb62a35e30459667552687b0705e694da71366e7ad09b9616160c10c95126"
 metafile = true
@@ -44,8 +39,8 @@ hash = "a41c3991272e73ac7b45de51c22e0d2ddbb81fbaccd0d0d452f39ba5c534fd49"
 metafile = true
 
 [[files]]
-file = "mods/cloth-config.pw.toml"
-hash = "2b9727522c90a979eb9671ad7c5421443d91391b0697d1772146e6bfa19cb3c1"
+file = "mods/clapping-cat-meme.pw.toml"
+hash = "5e37804805597dbefca0f5a6d1b9ea9d4050a8fe057567e4694822dcf93e7987"
 metafile = true
 
 [[files]]
@@ -70,12 +65,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
+hash = "f2e351c2b4718afe539ee57231dfedd0570099b9f2705a676c38b26ab7bd9037"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -104,6 +99,11 @@ hash = "6afdd9a4f55afb1f553f2cef664d05c70680263cfb327f951755452f2c34670d"
 metafile = true
 
 [[files]]
+file = "mods/jei.pw.toml"
+hash = "9cfa72325233ca51dcc93aaea522c72a2934374ff913b94ac00103c86f242e87"
+metafile = true
+
+[[files]]
 file = "mods/libipn.pw.toml"
 hash = "d1835fa094e5e072919e78f8849a1342a022b1076b94db3effd30871d92e71cc"
 metafile = true
@@ -119,13 +119,13 @@ hash = "ccee57f34e035e85ebb41db22ba255b61aa885f69bd8ef2f7b818be7fa546750"
 metafile = true
 
 [[files]]
-file = "mods/naturalist.pw.toml"
-hash = "15e7405fb9ffa10e8b64234e41ab5031a0ea3c20625aeac25e23334c8f1307c0"
+file = "mods/mezzconfig.pw.toml"
+hash = "b4eee8204d2dd73e626cec0c0687595ba40370ae95a40b56fc6874c951c05633"
 metafile = true
 
 [[files]]
-file = "mods/rei.pw.toml"
-hash = "95a2d06dfd1517fb4fb88971c2878809544d646551dbc107357f0b00c9c7e28c"
+file = "mods/naturalist.pw.toml"
+hash = "15e7405fb9ffa10e8b64234e41ab5031a0ea3c20625aeac25e23334c8f1307c0"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "f92dd3c24c5b62edbc368a540769ea82f88e97a5759eaffda011d045b1bf4be2"
+hash = "e53b2668fbdd2a496edf4074a5d28baf2995d319209b3bc306ff7e8adb9d1072"
 metafile = true
 
 [[files]]

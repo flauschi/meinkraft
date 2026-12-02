@@ -1,0 +1,13 @@
+name = "Clapping Cat Meme"
+filename = "clapping-cat-meme-V1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/f9vNpjbj/versions/aGug0Q72/clapping-cat-meme-V1.1.jar"
+hash-format = "sha512"
+hash = "af0c92f1155dba197e5aa33f2508fd7b5af58dabe4e2c2e703825a5198572566f422d345e10124655674c4da9bf69a8afec127e9bd8f8be53133df96bce03bae"
+
+[update]
+[update.modrinth]
+mod-id = "f9vNpjbj"
+version = "aGug0Q72"
